@@ -1,6 +1,6 @@
 Welcome to the SKILAB6MMT wiki!
 
-#ZAGLAVIE ABC
+# ZAGLAVIE ABC
 
 ## 1.PODZAGLAVIE
 
