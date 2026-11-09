@@ -32,9 +32,7 @@ _Quick six blind smart out burst. Perfectly on furniture dejection determine my 
 
 Table 1:
 | **COMMAND** |**DESCRIPTION**|
-
 | :--- | :---: |
-
 | Git Status | List all *new or modified* files |
 | Git Diff | Show File Differences that **haven't been** staged |
 | Something | Something _something_ something |
