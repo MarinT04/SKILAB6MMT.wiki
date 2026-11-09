@@ -37,3 +37,7 @@ Table 1:
 | Git Diff | Show File Differences that **haven't been** staged |
 | Something | Something _something_ something |
 
+## 3.Математичеки формли
+
+Дадено е квадратно уравнение:
+$$ax^2 + bx + c = 0$$
