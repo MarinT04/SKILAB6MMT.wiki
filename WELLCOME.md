@@ -1,3 +1,9 @@
+
+<img width="796" height="282" alt="R" src="https://github.com/user-attachments/assets/a9472dd6-99ea-4ed0-b0de-6f745f47ab01" />
+<br></br>
+
+
+
 Welcome to the SKILAB6MMT wiki!
 
 # ZAGLAVIE ABC
